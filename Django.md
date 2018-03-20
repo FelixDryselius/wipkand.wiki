@@ -14,3 +14,9 @@ mysite/settings.py: Settings/configuration for this Django project. Django setti
 **mysite/wsgi.py:** An entry-point for WSGI-compatible web servers to serve your project. See How to deploy with WSGI for more details.
 
 Källa: https://docs.djangoproject.com/en/2.0/intro/tutorial01/
+
+Three-step guide to making model changes:
+
+* Change your models (in models.py).
+* Run python manage.py makemigrations to create migrations for those changes
+* Run python manage.py migrate to apply those changes to the database.
