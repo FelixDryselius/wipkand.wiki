@@ -23,7 +23,8 @@ Three-step guide to making model changes:
 
 
 
-# How URLs are treated in django
+# How URLs are treated in django  
+[https://docs.djangoproject.com/en/2.0/topics/http/urls/#how-django-processes-a-request](https://docs.djangoproject.com/en/2.0/topics/http/urls/#how-django-processes-a-request)
 ***
 _CODE:_  
 from django.urls import path  
