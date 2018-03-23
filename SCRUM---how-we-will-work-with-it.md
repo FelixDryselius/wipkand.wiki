@@ -49,7 +49,3 @@ Main questions to ask:
 * What went well during the sprint? 
 * What could be improved in the next sprint?
 
-***
-
-## Time frame 
-The process starts with 
