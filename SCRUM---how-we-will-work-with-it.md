@@ -1,4 +1,3 @@
-# SCRUM - how we will work with it
 We will work with a simplified version of SCRUM that still contain the primary parts of the original one. The biggest differences are:
 
 * The number and division of roles we have
