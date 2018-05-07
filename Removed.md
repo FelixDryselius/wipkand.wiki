@@ -1,4 +1,13 @@
 ### Home
+
+      <div class="dropdown col-md-4">
+          <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Select shift
+          </button>
+          <div class="dropdown-menu" aria-labelledby="dropdownMenuButton" (ngModel)="selectShift" (ngModelChange)="onChange($event)" name="differentShifts">
+            <a class="dropdown-item" *ngFor="let chosenShift of shifts" ngValue="chosenShift" (click)="onChange(chosenShift)"> {{chosenShift}} </a>
+          </div>
+        </div>
 Html: 
 * class="input-number" in input elements
 * aria-label="Small" aria-describedby="inputGroup-sizing-sm"
