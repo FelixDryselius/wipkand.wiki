@@ -1,4 +1,6 @@
-<!--<div *ngIf="selectedShift == 'day'">
+### Scoreboard
+
+<div *ngIf="selectedShift == 'day'">
           <table class="table table-bordered">
             <thead class="thead-light">
               <tr>
@@ -41,7 +43,7 @@
               <button type="submit" class="btn btn-primary">Update</button>
             </div>
           </div>
-        </div> -->
+        </div> 
 
 ### Home
 
