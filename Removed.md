@@ -1,3 +1,48 @@
+<div *ngIf="selectedShift == 'day'">
+          <table class="table table-bordered">
+            <thead class="thead-light">
+              <tr>
+                <th></th>
+                <th *ngFor="let times of dayShiftTimes" class="text-center">{{ times.time }}</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="align-middle scoreboardLabels"># Shift</td>
+                <td *ngFor="let stat of shiftProdStats" class="align-middle">
+                  <input type="number" min="0" class="form-control inputMiddle" [value]="7<stat.time_stamp<16 ? stat.staff_quantity : ' '"
+                    name='{{ stat.time_stamp }}_sq' [ngModel]="stat.staff_quantity">
+                </td>
+              </tr>
+              <tr>
+                <td class="align-middle scoreboardLabels"># Produced</td>
+                <td *ngFor="let stat of shiftProdStats" class="align-middle">
+                  <input type="number" min="0" class="form-control inputMiddle" [value]="7<stat.time_stamp<16 ? stat.production_quantity : ' '"
+                    name='{{ stat.time_stamp }}_pq' [ngModel]="stat.production_quantity">
+                </td>
+              </tr>
+              <tr>
+                <td class="align-middle scoreboardLabels"># Discarded vials</td>
+                <td class="align-middle" colspan="8">
+                  <div class="col-md-2 discarded-vials">
+                    <input type="number" class="form-control">
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="row">
+            <div class="col-md-10">
+              <p *ngIf="scoreboardAdded" class="text-left">
+                {{ scoreboardAddedNotification }}
+              </p>
+            </div>
+            <div class="col-md-2" align="right">
+              <button type="submit" class="btn btn-primary">Update</button>
+            </div>
+          </div>
+        </div>
+
 ### Home
 
       <div class="dropdown col-md-4">
