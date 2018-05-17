@@ -14,10 +14,7 @@ This is a prioritised list of the different features that the final product will
 
 At the start of every *Sprint* we will decide on what to do during that *Sprint* from the Product Backlog and at the end of every Sprint we will usually redefine it. 
 
-### Sprint Planning
-At **the start of each SCRUM** the *Sprint Planning* meeting is held. This will take between one and two hours and during this time **we will decide what Product Backlog items to fill the SCRUM Backlog with**, *who* will do *what* and what we will have to do in order to achieve our goals.
-
-### SCRUM Backlog
+### Sprint Backlog
 This is the collections of things we, as a team, should complete during each *Sprint*. This means that the SCRUM Backlog gets rewritten, more or less, from one Sprint to another. The SCRUM Backlog will be made up of different **project cards** associated with each Sprint project. These cards will usually be assigned to the different group members by the SCRUM master.
 
 The meeting is divided into two parts:  
@@ -26,6 +23,9 @@ The meeting is divided into two parts:
 
 ### The Sprint
 Is one week long and during it we complete the assigned SCRUM Backlog items.
+
+### Sprint Planning
+At **the start of each SCRUM** the *Sprint Planning* meeting is held. This will take between one and two hours and during this time **we will decide what Product Backlog items to fill the SCRUM Backlog with**, *who* will do *what* and what we will have to do in order to achieve our goals.
 
 ### Daily SCRUM meetings
 Every day, at exactly 09:15 we will have a daily SCRUM meeting during which each person will answer the following questions:
