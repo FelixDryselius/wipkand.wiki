@@ -1,6 +1,2 @@
-<<<<<<< operatorPage
-import { CommentModule } from './comment/comment.module';
-import { CurrentBatchInfoModule } from './current-batch-info/current-batch-info.module';
-import { FinishBatchModule } from './finish-batch/finish-batch.module';
-import { OperationsModule } from './operations/operations.module';
-=======
+4.1.2 Having target groups with different needs
+After having logged in and started a batch operators will stay on the same page until they finish the batch. Everything they need to interact with on the application is available on this page. Other information they might need like batch history and comments is located in the top of the navbar to the left on the webpage. These pages are only accessible with an operator login to prevent from accidental data changes or deletions. Logged in as a supervisor you instead get access to pages with various tables and statistics displayed. So the solution to handle such distinctly different kinds of users is by restricting and allowing different pages depending on what your access is. This way the needs of both target groups can be met within the same application. 
