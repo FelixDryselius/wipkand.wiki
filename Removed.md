@@ -30,3 +30,21 @@ sortRecent() {
     }
     this.recentEvents = mergeSorted(this.prodList, this.commentList)
   }
+
+
+<div class="card" *ngFor="let event of recentEvents">
+          <h5 class="card-header" *ngIf="event.time_stamp">{{ event.time_stamp | date:'yyyy-MM-dd HH:mm:ss' }} | Production data</h5>
+          <h5 class="card-header" *ngIf="event.post_date">{{ event.post_date | date:'yyyy-MM-dd HH:mm:ss' }} | Comment</h5>
+          <div class="card-body eventCard">
+            <div class="card-title">
+              <b>{{ event.user_name }}</b>
+            </div>
+            <div class="row" *ngIf="event.time_stamp">
+              <p class="card-text col-md-5">Staff quantity: {{ event.staff_quantity }}</p>
+              <p class="card-text col-md-6">Production quantity: {{ event.production_quantity }}</p>
+            </div>
+            <div class="row" *ngIf="event.post_date">
+              <p class="card-text col-md-12">{{ event.text_comment }}</p>
+            </div>
+          </div>
+        </div>
